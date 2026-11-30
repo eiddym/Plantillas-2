@@ -184,7 +184,7 @@ import { AuthService } from '../../core/auth/auth.service';
 
       <!-- Footer branding -->
       <div class="copyright-bar">
-        Desarrollado por ARMOTECH 2026. armotech.org
+        Desarrollado por Ariel Ayaviri 2026.
       </div>
 
       <!-- ============================================================== -->

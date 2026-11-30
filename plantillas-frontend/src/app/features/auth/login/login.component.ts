@@ -131,7 +131,7 @@ import { AuthService } from '../../../core/auth/auth.service';
 
       <!-- Footer institucional con fecha dinámica -->
       <footer class="login-footer">
-        <span>Desarrollado por <strong>Armotech</strong> &copy; {{ anioActual }}</span>
+        <span>Desarrollado por <strong>Ariel Ayaviri</strong> &copy; {{ anioActual }}</span>
       </footer>
     </div>
   `,

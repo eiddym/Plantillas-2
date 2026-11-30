@@ -383,10 +383,10 @@ import { MosparoComponent, MosparoTokens } from '../../shared/components/mosparo
         </div>
       </main>
 
-      <!-- Footer Institucional Armotech -->
+      <!-- Footer Institucional -->
       <footer class="public-footer">
         <p>© 2026 Sistema Integral de Gestión Documental y Plantillas Institucionales</p>
-        <span class="footer-powered">Desarrollado con altos estándares de seguridad por ARMOTECH</span>
+        <span class="footer-powered">Desarrollado con altos estándares de seguridad por Ariel Ayaviri</span>
       </footer>
     </div>
   `,

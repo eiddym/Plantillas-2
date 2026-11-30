@@ -1378,7 +1378,7 @@ export class DashboardComponent implements OnInit {
           this.totalObservados.set(res.datos.total);
         }
       },
-      error: () => {}
+      error: () => { }
     });
 
     // 1-rec. Solo borradores guardados que no se enviaron aún (o devueltos para corrección)
@@ -1407,7 +1407,7 @@ export class DashboardComponent implements OnInit {
           this.totalPendientes.set(res.datos.total);
         }
       },
-      error: () => {}
+      error: () => { }
     });
 
     // 1b. Cargar total de documentos activos propios del usuario
@@ -1417,7 +1417,7 @@ export class DashboardComponent implements OnInit {
           this.totalDocs.set(res.datos.total);
         }
       },
-      error: () => {}
+      error: () => { }
     });
 
     // 1c. Cargar total de documentos aprobados/cerrados propios del usuario
@@ -1427,7 +1427,7 @@ export class DashboardComponent implements OnInit {
           this.totalAprobados.set(res.datos.total);
         }
       },
-      error: () => {}
+      error: () => { }
     });
 
     // 2. Cargar total de plantillas reales
@@ -1437,7 +1437,7 @@ export class DashboardComponent implements OnInit {
           this.totalPlantillas.set(res.datos.total);
         }
       },
-      error: () => {}
+      error: () => { }
     });
 
     // 3. Cargar total de usuarios reales
@@ -1447,7 +1447,7 @@ export class DashboardComponent implements OnInit {
           this.totalUsuarios.set(res.datos.length);
         }
       },
-      error: () => {}
+      error: () => { }
     });
 
     // 4. Cargar total de roles reales
@@ -1457,7 +1457,7 @@ export class DashboardComponent implements OnInit {
           this.totalRoles.set(res.datos.total);
         }
       },
-      error: () => {}
+      error: () => { }
     });
 
     // 5. Cargar total de unidades reales
@@ -1467,7 +1467,7 @@ export class DashboardComponent implements OnInit {
           this.totalUnidades.set(res.datos.total);
         }
       },
-      error: () => {}
+      error: () => { }
     });
 
     // 6. Cargar contadores de archivo (Institucional, General, Unidad)
@@ -1476,7 +1476,7 @@ export class DashboardComponent implements OnInit {
         const total = res.datos?.total !== undefined ? res.datos.total : (res.datos?.resultado?.length || 0);
         this.totalArchivoInstitucional.set(total);
       },
-      error: () => {}
+      error: () => { }
     });
 
     this.http.get<any>('/api/v1/archivo/general').subscribe({
@@ -1484,7 +1484,7 @@ export class DashboardComponent implements OnInit {
         const total = res.datos?.total_documentos !== undefined ? res.datos.total_documentos : (res.datos?.documentos?.length || 0);
         this.totalArchivoGeneral.set(total);
       },
-      error: () => {}
+      error: () => { }
     });
 
     const user = this.authService.currentUser() as any;
@@ -1494,7 +1494,7 @@ export class DashboardComponent implements OnInit {
         const total = res.datos?.total_documentos !== undefined ? res.datos.total_documentos : (res.datos?.documentos_propios?.length || 0);
         this.totalArchivoUnidad.set(total);
       },
-      error: () => {}
+      error: () => { }
     });
   }
 
